@@ -13,6 +13,8 @@ app.use(cors({
     origin: 'http://localhost:5173'
 }))
 
+app.use(express.static('dist'))
+
 let people=[
     {
       "name": "Arto Hellas",
