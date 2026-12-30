@@ -103,7 +103,7 @@ app.post('/api/people',(q,r)=>{
     }
 })
 
-const unknownEndpoint=(r,q)=>{
+const unknownEndpoint=(q,r)=>{
   r.status(404).json({
     error:"wtf are you getttting!"
   })
